@@ -25,3 +25,10 @@ Use local and simulated tests before external integrations. No paid services, de
 
 ## Ownership
 Private proprietary project. No public open-source license is granted. See [NOTICE](NOTICE.md).
+
+
+## Interactive agent qualification
+
+Measure supported voice, avatar and multimodal interactions for latency, interruption, accessibility, consent, isolation and independently verified task outcomes. Demonstrations alone do not establish production readiness.
+
+Qualification is tracked through the [TestLab independent testing requirements](https://github.com/Anselm04/TrillionAI-TestLab/blob/main/docs/TECHNOLOGY_INTELLIGENCE_QUALIFICATION.md). Existing implementation and test evidence must be reconciled before claiming completion.
