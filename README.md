@@ -15,7 +15,7 @@ Enable natural interaction with specialized AI agents through expressive animate
 - Tenant-isolated persistent memory with user-controlled export and deletion.
 - Agent routing, bounded tool execution, approval gates and audit trails.
 - Usage metering, customer-owned provider credentials and cost limits.
-- Independent integrations with AppForge, Marketing, Manager, Education, Secure, Identity, Observability and Elite.
+- Independent integrations with AppForge, Marketing, Manager, Education, TrillionOS-Security, Identity, Observability and Elite.
 
 ## Architecture
 See [architecture](docs/ARCHITECTURE.md), [engineering roadmap](docs/ROADMAP.md), and [security policy](SECURITY.md).
